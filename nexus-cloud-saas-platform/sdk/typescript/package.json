@@ -1,0 +1,14 @@
+{
+  "name": "@nexus-cloud/sdk",
+  "version": "1.0.0",
+  "description": "Unified TypeScript & JavaScript SDK for Nexus Cloud: Storage, Compute, Auth & Realtime",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node test.js"
+  },
+  "keywords": ["nexus", "supabase", "vercel", "cloud", "serverless", "realtime", "auth"],
+  "author": "Nexus Cloud Team",
+  "license": "Apache-2.0"
+}

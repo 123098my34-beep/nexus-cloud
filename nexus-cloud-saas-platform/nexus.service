@@ -1,0 +1,23 @@
+# ==============================================================================
+# Systemd Service File: Run Nexus 24/7 on any Linux VPS without Docker
+# Copy to: /etc/systemd/system/nexus.service
+# Enable:  sudo systemctl enable --now nexus
+# ==============================================================================
+
+[Unit]
+Description=Nexus Cloud Enterprise Engine
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/nexus
+Environment=PYTHONPATH=/home/ubuntu/nexus
+Environment=PORT=8080
+ExecStart=/usr/bin/python3 /home/ubuntu/nexus/nexus_engine/web/server.py
+Restart=always
+RestartSec=5
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
